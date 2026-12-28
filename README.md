@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Banking Management System – JDBC Edition
 
 A console-based Java 21 + JDBC + MySQL 8 learning project.
@@ -62,3 +63,6 @@ src/main/java/com/banking/
   util/PasswordUtil.java
   util/ValidationUtil.java
 ```
+=======
+# Banking-Management-System
+>>>>>>> 0dac222d45ddd69bec22f89eb0d6ec8b218d6d56
